@@ -29,7 +29,7 @@
   <a href="https://www.linkedin.com/in/pallavdholariya/">LinkedIn</a> ·
   <a href="https://github.com/Shivala-08">GitHub</a> ·
   <a href="mailto:pallavdholariya@gmail.com">Email</a> ·
-  <a href="https://pallav-os.vercel.app">Portfolio</a>
+  <a href="https://portfolio-v3-sooty-nine.vercel.app/">Portfolio</a>
 </p>
 
 <br>

@@ -89,7 +89,7 @@ PERSONAL_INFO = {
     "database": "PostgreSQL, Supabase",
     "infra": "Docker, GitHub Actions, Vercel, Linux",
     "email": "pallavdholariya@gmail.com",
-    "portfolio": "pallav-os.vercel.app",
+    "portfolio": "portfolio-v3-sooty-nine.vercel.app",
     "linkedin": "pallavdholariya",
     "github": "Shivala-08",
 }
