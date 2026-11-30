@@ -25,11 +25,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:pallavdholariya@gmail.com?subject=Resume Request">Resume</a> ·
+  <a href="resume.pdf">Resume</a> ·
   <a href="https://www.linkedin.com/in/pallavdholariya/">LinkedIn</a> ·
   <a href="https://github.com/Shivala-08">GitHub</a> ·
   <a href="mailto:pallavdholariya@gmail.com">Email</a> ·
-  <a href="https://pallav-os.vercel.app">Portfolio</a>
+  <a href="https://portfolio-v3-dun-iota.vercel.app/">Portfolio</a>
 </p>
 
 <br>
@@ -156,7 +156,7 @@ Mouse Drag / Scroll Input
 * **Transform Bugs:** During development, camera raycast picking failed. Debugging revealed an incorrect column-major matrix transposition inversion in the math loop. I resolved it by correcting the row-column indices in `Mat4.invert`.
 
 * **Status:** `🟢 PRODUCTION`
-* [View Source](https://github.com/Shivala-08/The-skynet) · [Live Demo](https://pallav-os.vercel.app)
+* [View Source](https://github.com/Shivala-08/The-skynet) · [Live Demo](https://portfolio-v3-dun-iota.vercel.app/)
 * [Performance Docs](https://github.com/Shivala-08/The-skynet/blob/main/docs/performance.md) · [Rendering Docs](https://github.com/Shivala-08/The-skynet/blob/main/docs/RENDERING.md)
 
 <br>
@@ -334,7 +334,7 @@ VS Code · Git · Claude Code · Antigravity IDE
 | Project | Role | Status | Links |
 | --- | --- | --- | --- |
 | `Deploy Forge` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/deploy-forge) · [🔗 Live Demo](https://deploy-forge-4klc.vercel.app) |
-| `The Skynet` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/The-skynet) · [🔗 Live Demo](https://pallav-os.vercel.app) |
+| `The Skynet` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/The-skynet) · [🔗 Live Demo](https://portfolio-v3-dun-iota.vercel.app/) |
 | `Omnitrix OS` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/ben-10-os) · [🔗 Live Demo](https://ben-10-os.vercel.app) |
 | `CineVault` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/cinevault) · [🔗 Live Demo](https://cinevault-eight-red.vercel.app) |
 | `Context Transfer_` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/context-shifter) · [🔗 Site](https://context-transfer.vercel.app) |
