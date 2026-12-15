@@ -13,7 +13,7 @@
 
 ## Identity
 
-<h2 align="center">AI/ML Engineer · Systems Builder</h2>
+<h2 align="center">AI/ML Engineer · Systems Builder · Open Source</h2>
 
 <p align="center">
   Curious enough to learn anything.<br>
@@ -21,7 +21,16 @@
 </p>
 
 <p align="center">
-  🟢 <strong>OPEN TO SOFTWARE ENGINEERING / AI/ML INTERNSHIPS</strong>
+  Computer Science student interested in software engineering,<br>
+  open-source ecosystems, and AI/ML.<br>
+  I enjoy building systems, investigating technical problems,<br>
+  and turning ideas into working implementations.<br>
+  Currently exploring software supply chain security through<br>
+  <a href="https://github.com/Shivala-08/bear-research">BEAR Mini Research</a>.
+</p>
+
+<p align="center">
+  🟢 <strong>OPEN TO SOFTWARE ENGINEERING · OPEN-SOURCE · AI/ML INTERNSHIPS</strong>
 </p>
 
 <p align="center">
@@ -43,10 +52,68 @@
   </picture>
 </p>
 
+## 🔬 Featured Research — BEAR Mini Research
+
+### Exploring Inherited Software Supply Chain Risk
+
+An independent research prototype investigating whether projects with good repository-level
+security practices still inherit risk from weakly maintained or vulnerable dependencies.
+
+**Repository:** [BEAR Mini Research](https://github.com/Shivala-08/bear-research) · [Research reports](https://github.com/Shivala-08/bear-research/tree/main/reports) · [Methodology](https://github.com/Shivala-08/bear-research#h-experimental-methodology)
+
+> GUAC integration and dependency-depth analysis land in [PR #1](https://github.com/Shivala-08/bear-research/pull/1).
+
+### Research Stack
+
+- **OpenSSF Scorecard** — repository security assessment
+- **Syft** — SBOM generation (SPDX + CycloneDX)
+- **OSV-Scanner** — vulnerability identification
+- **GUAC** — supply-chain graph ingestion (in review, PR #1)
+- **Python** — data normalization and analysis
+
+### Preliminary Experiment
+
+| Metric | Result |
+|---|---:|
+| Repositories analyzed | 11 |
+| Ecosystems | npm, PyPI |
+| Package records | 2,633 |
+| Unique PURLs | 2,210 |
+| Vulnerability records | 482 |
+| Unique OSV identifiers | 364 |
+| Passing unit tests | 20 |
+
+### Research Questions
+
+1. Which Scorecard security checks fail most frequently?
+2. Do well-scored projects inherit risks from their dependencies?
+3. Are multiple projects relying on the same weak or vulnerable packages?
+
+### What Is Actually Implemented
+
+- Pinned-checkout collection, Scorecard, Syft, and OSV-Scanner runs: 44/44 commands
+  succeeded on the saved snapshot.
+- Normalization, PURL mapping, coverage accounting, and the three research tables, with
+  missing data kept separate from failing data.
+- 20 `unittest` tests covering the parser and analysis paths.
+
+**Status:** Exploratory research prototype. The sample is small (11 repositories) and not
+statistically representative. Vulnerability counts are *collected OSV records*, not proof
+of exploitability. GUAC integration and full direct/transitive dependency resolution are
+not implemented yet — the repo says so explicitly rather than implying otherwise.
+
+> This is an independent experiment inspired by the OpenSSF BEAR mentorship project.
+> It is **not** an official OpenSSF project, deliverable, or endorsed implementation.
+
+<br>
+
+---
+
 ## 🔨 Currently Building
 
 | Project | Focus |
 |---|---|
+| 🔬 BEAR Research | Software supply chain security |
 | 🚀 Deploy Forge | Git-backed deployment infrastructure |
 | 🌐 The Skynet | Custom WebGL + performance engineering |
 | 🧩 Context Transfer | macOS menu bar · portable LLM context cards |
@@ -57,14 +124,17 @@
 
 ---
 
-## 📊 Measured Results
+## 📊 Selected Engineering Results
 
 | Project | Measurement | Result |
 |---|---|---:|
 | The Skynet | 3D renderer bundle | **883 KB → 24.9 KB** |
 | Deploy Forge | Local production build | **~15s** |
 | Context Transfer | Token compression | **18.4k → 2.1k tokens · 89% smaller** |
+| BEAR Research | Package records analyzed | **2,633** |
 
+> Each number above is reproducible from the linked repository. The BEAR figure counts
+> collected package records in a convenience sample, not ecosystem-wide coverage.
 
 <br>
 
@@ -230,25 +300,25 @@ A deployed system teaches more than an unfinished abstraction.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Technical Stack
 
 ### Languages
-Python · JavaScript · SQL · Bash
+Python · JavaScript · TypeScript · SQL · Bash
+
+### Security & Research
+OpenSSF Scorecard · Syft · OSV-Scanner · SBOM (SPDX, CycloneDX) · PURLs
+
+### Backend & Data
+FastAPI · PostgreSQL · Supabase · REST APIs · JSON
 
 ### Frontend
-React · Next.js · Tailwind · HTML · CSS · Framer Motion · Lenis
-
-### Backend
-FastAPI
-
-### Data
-PostgreSQL · Supabase
+React · Next.js · Tailwind CSS · HTML · CSS · Framer Motion · Lenis
 
 ### Infrastructure
-Docker · GitHub Actions · Vercel · Cloudflare · Linux · ngrok
+Docker · GitHub Actions · Vercel · Cloudflare · Linux
 
 ### Tools
-VS Code · Git · Claude Code · Antigravity IDE
+Git · GitHub · VS Code · Claude Code · Antigravity IDE
 
 <br>
 
@@ -333,6 +403,7 @@ VS Code · Git · Claude Code · Antigravity IDE
 
 | Project | Role | Status | Links |
 | --- | --- | --- | --- |
+| `BEAR Research` | Solo | 🟡 Research | [Repo](https://github.com/Shivala-08/bear-research) |
 | `Deploy Forge` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/deploy-forge) · [🔗 Live Demo](https://deploy-forge-4klc.vercel.app) |
 | `The Skynet` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/The-skynet) · [🔗 Live Demo](https://pallav-os.vercel.app) |
 | `Omnitrix OS` | Solo | 🟢 Live | [Repo](https://github.com/Shivala-08/ben-10-os) · [🔗 Live Demo](https://ben-10-os.vercel.app) |
@@ -360,6 +431,9 @@ Full-stack movie discovery application built on the TMDB API — infinite trendi
 ## Lab Notes
 
 Things I'm currently trying to understand:
+* **Software Supply Chain Security:** Inherited dependency risks, SBOM analysis, repository security posture, and vulnerability correlation.
+* **Dependency Graphs:** Understanding package relationships, transitive dependencies, and shared weak points.
+* **Data Provenance in Research:** Making every metric in BEAR traceable to a saved artifact, and keeping "missing" separate from "failing."
 * **RAG Chunking Strategy:** How retrieval quality changes with dynamic semantic boundary chunking vs. fixed-token limits.
 * **RAG Evaluation:** Finding repeatable, automated retrieval metrics (Recall/MRR) to measure pipeline shifts without relying on "it feels good."
 * **GPU Context Underneath Frameworks:** Understanding how vertex/index buffers and shaders bind to OpenGL/WebGL contexts without rendering abstractions.
@@ -371,7 +445,7 @@ Things I'm currently trying to understand:
 
 ## 🤝 Let's Build Something
 
-I'm looking for opportunities to work on real engineering problems across software systems, AI/ML, developer infrastructure, and performance-focused applications.
+I'm looking for opportunities to work on real engineering problems across software systems, open-source, AI/ML, developer infrastructure, and performance-focused applications.
 
 If you're building something interesting, I'd love to hear about it.
 
@@ -383,4 +457,4 @@ If you're building something interesting, I'd love to hear about it.
 
 </div>
 
-> 🟢 Open to Software Engineering and AI/ML Internship opportunities.
+> 🟢 Open to Software Engineering, Open-Source, and AI/ML Internship opportunities.
