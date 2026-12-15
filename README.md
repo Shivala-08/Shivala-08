@@ -59,16 +59,14 @@
 An independent research prototype investigating whether projects with good repository-level
 security practices still inherit risk from weakly maintained or vulnerable dependencies.
 
-**Repository:** [BEAR Mini Research](https://github.com/Shivala-08/bear-research) · [Research reports](https://github.com/Shivala-08/bear-research/tree/main/reports) · [Methodology](https://github.com/Shivala-08/bear-research#h-experimental-methodology)
-
-> GUAC integration and dependency-depth analysis land in [PR #1](https://github.com/Shivala-08/bear-research/pull/1).
+**Repository:** [BEAR Mini Research](https://github.com/Shivala-08/bear-research) · [Research reports](https://github.com/Shivala-08/bear-research/tree/main/reports) · [GUAC notes](https://github.com/Shivala-08/bear-research/blob/main/GUAC.md) · [Methodology](https://github.com/Shivala-08/bear-research#h-experimental-methodology)
 
 ### Research Stack
 
 - **OpenSSF Scorecard** — repository security assessment
 - **Syft** — SBOM generation (SPDX + CycloneDX)
 - **OSV-Scanner** — vulnerability identification
-- **GUAC** — supply-chain graph ingestion (in review, PR #1)
+- **GUAC** — supply-chain graph ingestion and enrichment
 - **Python** — data normalization and analysis
 
 ### Preliminary Experiment
@@ -81,7 +79,7 @@ security practices still inherit risk from weakly maintained or vulnerable depen
 | Unique PURLs | 2,210 |
 | Vulnerability records | 482 |
 | Unique OSV identifiers | 364 |
-| Passing unit tests | 20 |
+| Passing unit tests | 39 |
 
 ### Research Questions
 
@@ -95,12 +93,16 @@ security practices still inherit risk from weakly maintained or vulnerable depen
   succeeded on the saved snapshot.
 - Normalization, PURL mapping, coverage accounting, and the three research tables, with
   missing data kept separate from failing data.
-- 20 `unittest` tests covering the parser and analysis paths.
+- GUAC graph layer: 11/11 SBOMs ingested locally, 6,803 `IsDependency` edges and
+  36 `HasSourceAt` rows exported after deps.dev enrichment.
+- Direct vs. transitive classification for 8 of 11 repositories. 1,871 of 2,631 package
+  rows stay `UNKNOWN` where no dependency root was identifiable — reported, not hidden.
+- 39 `unittest` tests covering the parser, mapping, GUAC, and dependency-graph paths.
 
 **Status:** Exploratory research prototype. The sample is small (11 repositories) and not
 statistically representative. Vulnerability counts are *collected OSV records*, not proof
-of exploitability. GUAC integration and full direct/transitive dependency resolution are
-not implemented yet — the repo says so explicitly rather than implying otherwise.
+of exploitability. Full dependency-depth coverage is uneven across repositories, and the
+`UNKNOWN` bucket is not a random sample.
 
 > This is an independent experiment inspired by the OpenSSF BEAR mentorship project.
 > It is **not** an official OpenSSF project, deliverable, or endorsed implementation.
